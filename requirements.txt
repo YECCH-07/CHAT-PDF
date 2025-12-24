@@ -1,0 +1,37 @@
+# ===== CORE DEPENDENCIES =====
+fastapi
+uvicorn
+pydantic
+python-dotenv>=1.0.0
+nest_asyncio>=1.5.0
+
+# ===== LLAMA INDEX (Framework RAG) =====
+llama-index-core>=0.10.0
+
+# ===== OCR Y PROCESAMIENTO DE PDFs (100% GRATUITO) =====
+# Reemplaza LlamaParse (que era de pago)
+paddleocr>=2.7.0           # OCR local gratuito de alta calidad
+pymupdf>=1.23.0            # PyMuPDF para leer PDFs
+Pillow>=10.0.0             # Procesamiento de imágenes
+
+# ===== LLM LOCAL (100% GRATUITO) =====
+# Reemplaza Google Gemini (que era de pago)
+llama-index-llms-ollama>=0.1.0   # Integración con Ollama
+# Nota: También necesitas instalar Ollama por separado: https://ollama.com
+
+# ===== EMBEDDINGS LOCALES (100% GRATUITO) =====
+# Reemplaza Google Gemini Embeddings (que era de pago)
+llama-index-embeddings-huggingface>=0.1.0
+sentence-transformers>=2.2.0  # Incluye cross-encoder para reranking
+torch>=2.0.0                  # Backend para embeddings (CPU compatible)
+
+# ===== BASE DE DATOS VECTORIAL (YA ERA GRATUITO) =====
+llama-index-vector-stores-chroma
+chromadb
+
+# ===== DEPENDENCIAS OPCIONALES (COMENTADAS) =====
+# Las siguientes eran de pago y ya NO se necesitan:
+# llama-parse>=0.4.0                    # ❌ PAGO - Reemplazado por PaddleOCR
+# llama-index-embeddings-google         # ❌ PAGO - Reemplazado por HuggingFace
+# llama-index-embeddings-openai         # ❌ PAGO - Reemplazado por HuggingFace
+# llama-index-llms-google-genai         # ❌ PAGO - Reemplazado por Ollama
